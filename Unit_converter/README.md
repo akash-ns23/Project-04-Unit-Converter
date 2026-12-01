@@ -36,15 +36,6 @@ cd unitly
 flutter run
 ```
 
-## Project structure
-
-```text
-interncircle_project_04_unit_converter/
-├── main.dart
-├── README.md
-└── project-4-guide.pdf
-```
-
 ## Conversion coverage
 
 **Length:** meter, kilometer, centimeter, millimeter, mile, foot, inch.  
